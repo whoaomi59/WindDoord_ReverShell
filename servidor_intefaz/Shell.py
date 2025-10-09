@@ -7,8 +7,8 @@ import io
 from threading import Thread
 import time
 
-IP = "192.168.56.1"  # Cambia a la IP del servidor
-PORT = 8080
+IP = "4.tcp.ngrok.io"  # Cambia a la IP del servidor
+PORT = 15500
 AUDIO_PORT = 8087  # Puerto para el audio
 
 def send_audio():
